@@ -53,8 +53,8 @@ Repo GitHub `decoolboy-source/OCEANBLUEselect`, GitHub Pages từ nhánh `main`,
 App chạy tại `/OCEANBLUEselect/` chung origin với site chính và các app khác, nên:
 
 - Service worker đăng ký tương đối `./sw.js`, scope `./`.
-- Cache tên `OCEANBLUEselect-v<số>`; khi kích hoạt chỉ xoá cache có tiền tố này.
-- Khoá localStorage có tiền tố `OCEANBLUEselect:`.
+- Cache tên `OCEANBLUEselect-v<số>`; khi kích hoạt chỉ xóa cache có tiền tố này.
+- Khóa localStorage có tiền tố `OCEANBLUEselect:`.
 - File xuất dữ liệu `OCEANBLUEselect_YYYYMMDD.json` (`app: "OCEANBLUEselect"`, `schemaVersion: 1`).
 
 Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong
@@ -74,5 +74,5 @@ Màu chủ đạo xanh chung cho mọi công cụ (màu nhóm giải nhiệt ch�
 
 ### 2026-11-26.1 — bản đầu `OCEANBLUEselect-v1`
 
-Tách từ ECselect: chỉ dữ liệu OceanBlue (Yantai OceanBlue Refrigeration); khoá lưu trữ, cache,
+Tách từ ECselect: chỉ dữ liệu OceanBlue (Yantai OceanBlue Refrigeration); khóa lưu trữ, cache,
 file xuất dữ liệu dùng tiền tố `OCEANBLUEselect`.

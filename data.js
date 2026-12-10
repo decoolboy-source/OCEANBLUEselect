@@ -22,7 +22,7 @@ const DATABASE = {
    },
    "selectionProcedure": {
     "vi": [
-     "Xác định tổng công suất lạnh + công suất trục nén của các máy nén.",
+     "Xác định tổng năng suất lạnh + công suất trục nén của các máy nén.",
      "Xác định nhiệt độ ngưng tụ và nhiệt độ bầu ướt sử dụng.",
      "Tra hệ số hiệu chỉnh R theo bảng tương ứng với môi chất.",
      "Tổng công suất ngưng tụ cần = (tổng lạnh + trục nén) × R.",
@@ -935,7 +935,7 @@ const DATABASE = {
    },
    "selectionProcedure": {
     "vi": [
-     "Xác định tổng công suất lạnh + công suất trục nén của các máy nén.",
+     "Xác định tổng năng suất lạnh + công suất trục nén của các máy nén.",
      "Xác định nhiệt độ ngưng tụ và nhiệt độ bầu ướt sử dụng.",
      "Tra hệ số hiệu chỉnh R theo bảng tương ứng với môi chất.",
      "Tổng công suất ngưng tụ cần = (tổng lạnh + trục nén) × R.",
@@ -1957,7 +1957,7 @@ const DATABASE = {
    },
    "selectionProcedure": {
     "vi": [
-     "Xác định tổng công suất lạnh + công suất trục nén của các máy nén.",
+     "Xác định tổng năng suất lạnh + công suất trục nén của các máy nén.",
      "Xác định nhiệt độ ngưng tụ và nhiệt độ bầu ướt sử dụng.",
      "Tra hệ số hiệu chỉnh R theo bảng tương ứng với môi chất.",
      "Tổng công suất ngưng tụ cần = (tổng lạnh + trục nén) × R.",
